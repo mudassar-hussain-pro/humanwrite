@@ -1,0 +1,21 @@
+# Choose a form for the reader
+
+Use the relevant row as a starting point. Follow the supplied publication template and purpose. Combine rows for hybrid tasks. Preserve domain conventions even when adapting English complexity. These are editorial defaults informed by S03, S05, S08–S15 and S22.
+
+| Form | Organize around | Voice and evidence | Check before release |
+|---|---|---|---|
+| Blog or article | A reader’s actual question, a relevant observation and an explanation. | Ground the angle in a case or source. Identify opinion. | Would the opening fit ten unrelated topics? Replace it if so. |
+| Academic writing | Claim, method or argument, evidence and limits in the required structure. | Maintain discipline-specific formality and citation style. Keep terms stable. | Separate association, mechanism and causation. Check quotations and reference pairs. |
+| Educational writing | What the learner should be able to do. Build from prerequisite to example to independent check. | Introduce one difficult distinction at a time. Scope a rule to the example when it has exceptions. Give a counterexample when useful. | Can the learner apply it to a fresh case? |
+| Technical documentation | Prerequisites, supported versions, exact inputs, observable result and failure conditions. | Use literal labels, code, paths and units. Distinguish required, optional and default. | Never translate an identifier or claim a command was tested if it was not. |
+| Business or executive report | Decision, options, cost, risks and responsible party. | Separate observations, forecasts and recommendations. State currency, period and comparison baseline. | Is the decision possible with the evidence given? Name the missing dependency. |
+| Professional email | Relationship, purpose, smallest necessary context and one clear request if needed. | Calibrate greeting and formality to the sender. Include a supplied deadline or timezone. | No invented urgency, commitment, attachment, signature or prior conversation. |
+| Marketing or web copy | A real audience need, supported capability, relevant condition and useful next step. | Match brand voice. Use verifiable benefits. | Let headings name a useful action. Avoid merely echoing the next sentence. Check every comparative, guarantee, testimonial, price and call to action. A confirmed feature alone gives no launch date or evidence it is new. |
+| Product description | Compatibility, intended use, differentiating features and constraints. | Use exact sizes, materials and variants. Explain a practical consequence when supported. | Distinguish included items from accessories and maximum from typical performance. |
+| Tutorial or instruction | Starting state, ordered actions, checkpoint and supported recovery. | Write commands in parallel. Put warnings before affected steps. | Can a novice tell whether each step succeeded? Avoid inventing a rollback. |
+| Research summary | Question, design, sample, result, limitation and defensible implication. | Attach study identity and scope to findings. Keep uncertainty and denominator. When groups share the same count, distinguish them by name and place the base next to each percentage. | Check source identity and corrections. Avoid merging unlike study populations. |
+| Social post | One useful idea or event with essential conditions visible before truncation. | Fit platform, community tone and requested character budget. | Count the actual text and preserve disclosures and key dates. No invented links or automatic hashtags. |
+| Creative or narrative | Point of view, desire, scene and a change the reader can observe. | Allow deliberate fragments, refrain, dialect, silence and surprise. | Keep continuity and invention inside the fictional frame. Do not pass invented memories off as real. |
+| Journalism | Verified event, source, context, response and what remains unresolved. | Attribute contested claims nearby and quote exactly. | Report only actual contact and verification. Never invent an eyewitness. |
+
+**When needs compete.** An executive summary of research can lead with a decision and keep the study limitation in the same paragraph. A public technical tutorial can explain a protected label in plain words next to the exact label. A one-line post cannot drop a required disclosure to make room for a slogan.
