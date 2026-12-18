@@ -1,0 +1,14 @@
+interface:
+  display_name: HumanWrite
+  short_description: Write and edit for the reader while protecting meaning
+  default_prompt: Use $humanwrite to revise this draft for its readers
+    while preserving my voice, evidence and intended meaning.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
